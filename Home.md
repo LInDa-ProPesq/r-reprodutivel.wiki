@@ -4,8 +4,8 @@ Alguns projetos são mais complexos do que outros e consequentemente podem torna
 Existem muitas ferramentas e técnicas estão disponíveis para ajudar a superar esses desafios.  
 ## **O que torna uma análise reproduzível?** 
 Uma citação no CRAN-R Project define um propósito da pesquisa reproduzível desta forma: 
-> O objetivo da pesquisa reproduzível é vincular instruções específicas à análise de dados e dados experimentais para que os estudos possam ser recriados, melhor compreendidos e verificados. 
-Buscando uma nova forma para o desenvolvimento de projetos compartilhados e consistentes, e para que isso seja possível, é preciso responder a 5 perguntas sobre seu projeto: 
+> O objetivo da pesquisa reproduzível é vincular instruções específicas à análise de dados e dados experimentais para que os estudos possam ser recriados, melhor compreendidos e verificados.>  
+Para o desenvolvimento de projetos compartilhados e consistentes, e para que isso seja possível, é preciso responder a 5 perguntas sobre seu projeto: 
 1. O que fiz? 
 2. Por que fiz? 
 3. Como configurei o ambiente no momento da análise? 
